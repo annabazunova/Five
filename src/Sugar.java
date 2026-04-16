@@ -1,5 +1,6 @@
 public class Sugar {
     static void main() {
         System.out.println(1);
+        System.out.println(2);
     }
 }
